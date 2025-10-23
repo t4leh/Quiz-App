@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+  color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app-container {
+  background: rgba(30,41,59,0.95);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.4);
+  width: 95%;
+  max-width: 650px;
+  text-align: center;
+}
+
+.app-title {
+  font-weight: 600;
+  color: #38bdf8;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 18px;
+  margin: 6px 2px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+button:hover { opacity: 0.85; }
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+}
+
+.screen { display: none; animation: fadeIn 0.4s ease; }
+.active { display: block; }
+
+.card {
+  background: #334155;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* Quiz Options */
+#options-container button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin: 10px 0;
+  background: #475569;
+  color: #f8fafc;
+  padding: 12px;
+  font-size: 15px;
+}
+
+.correct { background-color: #22c55e !important; color: #fff; }
+.incorrect { background-color: #ef4444 !important; color: #fff; }
+
+.quiz-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+/* Scoreboard */
+#score-list li {
+  background: #475569;
+  padding: 12px 15px;
+  border-radius: 10px;
+  margin: 6px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Manage Questions */
+#question-list li {
+  background: #475569;
+  color: #f8fafc;
+  padding: 12px 15px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 6px 0;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+#question-list li:hover { background: #64748b; }
+
+#question-list li button {
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+#question-list li button.edit-btn {
+  background: #38bdf8;
+  color: #0f172a;
+}
+#question-list li button.edit-btn:hover { background: #0ea5e9; }
+
+#question-list li button.delete-btn {
+  background: #ef4444;
+  color: #fff;
+}
+#question-list li button.delete-btn:hover { background: #dc2626; }
+
+/* Add/Edit Question Form */
+#add-question .form-group { text-align: left; margin-top: 10px; }
+#add-question .form-group input, #add-question .form-group select { margin-bottom: 10px; }
+#add-question .form-group button { margin-right: 5px; }
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
